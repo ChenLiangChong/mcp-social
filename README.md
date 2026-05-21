@@ -107,7 +107,8 @@ pip install -r requirements.txt
 ### Instagram（ig_*）
 - `ig_publish_image` / `ig_publish_reel` / `ig_publish_story`
 - `ig_get_comments` / `ig_reply_comment` / `ig_delete_comment` / `ig_hide_comment`
-- `ig_get_insights` / `ig_get_post_insights`
+- `ig_get_insights` — 帳號洞察（reach/profile_views/website_clicks）
+- `ig_get_post_insights` — 單篇貼文洞察（Reel 自動偵測，加撈 `ig_reels_avg_watch_time` / `ig_reels_video_view_total_time` / `total_interactions`）
 - `ig_get_conversations` / `ig_get_messages` / `ig_send_dm`
 
 ### Threads（threads_*）
